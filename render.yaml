@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: botafk
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
